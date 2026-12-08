@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for considering a contribution. skill-triage is small on purpose — the goal is to prevent skill thrash, not to grow into a meta-framework.
+Thanks for considering a contribution. skill-triage is small on purpose: the goal is to prevent skill thrash, not to grow into a meta-framework.
 
 ## Before you open a PR
 
@@ -20,7 +20,7 @@ Thanks for considering a contribution. skill-triage is small on purpose — the 
 
 - Additions to the SKILL.md that bloat the prompt without addressing a concrete failure. Token bloat is a regression.
 - New features that introduce a dependency beyond `bash`, `awk`, `find`, `mktemp`, `git`. Keeping the surface small is a feature.
-- Changes that soften the 4-tier complexity rubric or the skill budget cap. Both are load-bearing — soften them only with a concrete failure mode they make worse.
+- Changes that soften the 4-tier complexity rubric or the skill budget cap. Both are load-bearing; soften them only with a concrete failure mode they make worse.
 - Auto-install behavior in the discovery fallback. Discovery suggests; the user installs.
 
 ## Commit and PR style

@@ -8,7 +8,7 @@ If you do not get a reply within 7 days, open a public issue tagging `@karankuma
 
 ## What this skill does with your data
 
-skill-triage runs locally. The bundled scanner reads SKILL.md frontmatter from your own machine and writes a per-UID cache under `${XDG_CACHE_HOME:-$HOME/.cache}/skill-triage/`. The cache contains only skill names, source labels, and skill descriptions — nothing user-specific.
+skill-triage runs locally. The bundled scanner reads SKILL.md frontmatter from your own machine and writes a per-UID cache under `${XDG_CACHE_HOME:-$HOME/.cache}/skill-triage/`. The cache contains only skill names, source labels, and skill descriptions: nothing user-specific.
 
 Two paths involve external network calls:
 
@@ -44,7 +44,7 @@ If you do not want any web calls:
 
 - Set `SKILL_TRIAGE_NO_DISCOVERY=1`. The skill then skips discovery and gives a plain `proceed directly` verdict. This is an instruction to Claude, not a hard block.
 - Disable `WebFetch` and `WebSearch` for sessions where skill-triage runs. The skill detects tool-unavailability and falls through to a plain `proceed directly` verdict.
-- Or remove the "Step 4c — Discovery fallback" section from your local copy of `SKILL.md`.
+- Or remove the "Step 4c: Discovery fallback" section from your local copy of `SKILL.md`.
 
 ## Threat model
 
